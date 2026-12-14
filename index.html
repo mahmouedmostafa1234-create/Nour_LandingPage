@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>منصة نور | تحفيظ القرآن الكريم وعلوم الدين للأطفال</title>
+    <meta name="description"
+        content="منصة لتعليم الأطفال والمراهقين من 5 إلى 17 سنة حفظ القرآن الكريم وتلاوته وعلوم الدين الإسلامي." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ============ HEADER ============ -->
+    <!-- ملاحظة: "نور" اسم مؤقت للمنصة، عدّله هنا وفي الفوتر وفي quran.js -->
+    <header class="header" id="header">
+        <div class="container header__inner">
+            <a href="#home" class="logo" aria-label="Noor">
+                <span class="logo__mark">☪</span>
+                <span class="logo__text" data-i18n="brand">منصة نور</span>
+            </a>
+
+            <nav class="nav" id="nav" aria-label="Main">
+                <a href="#about" data-i18n="nav.about">من نحن</a>
+                <a href="#programs" data-i18n="nav.programs">البرامج</a>
+                <a href="#journey" data-i18n="nav.journey">رحلة التعلم</a>
+                <a href="#method" data-i18n="nav.method">المنهجية</a>
+                <a href="#teachers" data-i18n="nav.teachers">المعلمون</a>
+                <a href="#faq" data-i18n="nav.faq">الأسئلة الشائعة</a>
+                <a href="#contact" data-i18n="nav.contact">تواصل معنا</a>
+            </nav>
+
+            <div class="header__actions">
+                <button class="icon-btn" id="langToggle" type="button" aria-label="Change language">EN</button>
+                <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode">
+                    <span class="theme-icon theme-icon--moon">🌙</span>
+                    <span class="theme-icon theme-icon--sun">☀️</span>
+                </button>
+                <a href="#register" class="btn btn--primary btn--sm header__cta" data-i18n="nav.register">سجّل الآن</a>
+                <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ============ 1. HERO ============ -->
+        <section class="hero pattern" id="home">
+            <div class="container hero__grid">
+                <div class="hero__content reveal">
+                    <p class="basmala">بسم الله الرحمن الرحيم</p>
+                    <span class="badge" data-i18n="hero.badge">🌙 من 5 إلى 17 سنة</span>
+                    <h1>
+                        <span data-i18n="hero.title1">ننمّي حبّ القرآن الكريم في قلوب</span>
+                        <span class="hl" data-i18n="hero.title2">أبنائنا</span>
+                    </h1>
+                    <p class="hero__text" data-i18n="hero.text">
+                        رحلة تعليمية هادئة ومنظمة لحفظ القرآن الكريم وإتقان تلاوته وتعلّم علوم الدين، تناسب عمر كل طفل
+                        ومستواه، وتغرس فيه القيم والأخلاق الإسلامية.
+                    </p>
+                    <div class="hero__btns">
+                        <a href="#register" class="btn btn--primary" data-i18n="hero.cta1">سجّل طفلك الآن</a>
+                        <a href="#programs" class="btn btn--ghost" data-i18n="hero.cta2">تعرّف على البرامج</a>
+                    </div>
+                    <blockquote class="hadith">
+                        <p data-i18n="hero.hadith">«خيرُكم من تعلَّم القرآنَ وعلَّمه»</p>
+                        <cite data-i18n="hero.hadith.src">رواه البخاري</cite>
+                    </blockquote>
+                </div>
+
+                <div class="hero__visual reveal" aria-hidden="true">
+                    <div class="hero__card">
+                        <svg viewBox="0 0 300 280" class="illus" xmlns="http://www.w3.org/2000/svg">
+                            <!-- crescent + stars -->
+                            <path d="M214 40a40 40 0 1 0 22 70a32 32 0 1 1-22-70z" fill="#d4a537" />
+                            <circle cx="262" cy="44" r="5" fill="#d4a537" />
+                            <circle cx="40" cy="60" r="4" fill="#d4a537" />
+                            <circle cx="70" cy="30" r="3" fill="#fff" opacity=".8" />
+                            <!-- rehal (stand) -->
+                            <path d="M70 250 L150 170 L230 250" stroke="#8a5a2b" stroke-width="12" fill="none"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <!-- open book -->
+                            <path
+                                d="M40 130 Q95 112 150 136 Q205 112 260 130 L260 214 Q205 196 150 220 Q95 196 40 214 Z"
+                                fill="#fff" />
+                            <path d="M150 136 L150 220" stroke="#127a63" stroke-width="4" />
+                            <path d="M40 130 Q95 112 150 136 L150 220 Q95 196 40 214 Z" fill="#e8f5f0" />
+                            <g stroke="#127a63" stroke-width="3" stroke-linecap="round" opacity=".55">
+                                <path d="M58 150 Q95 140 134 156" />
+                                <path d="M58 166 Q95 156 134 172" />
+                                <path d="M58 182 Q95 172 134 188" />
+                                <path d="M166 156 Q205 140 242 150" />
+                                <path d="M166 172 Q205 156 242 166" />
+                                <path d="M166 188 Q205 172 242 182" />
+                            </g>
+                            <path d="M40 214 Q95 196 150 220 Q205 196 260 214" stroke="#0d5c4a" stroke-width="6"
+                                fill="none" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <span class="float float--1">📖</span>
+                    <span class="float float--2">⭐</span>
+                    <span class="float float--3">🕌</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 2. ABOUT ============ -->
+        <section class="section" id="about">
+            <div class="container about">
+                <div class="about__text reveal">
+                    <span class="eyebrow" data-i18n="about.eyebrow">من نحن</span>
+                    <h2 data-i18n="about.title">تعليم وتربية بروح إيمانية</h2>
+                    <p data-i18n="about.p1">
+                        منصة تعليمية تهدف إلى تعليم الأطفال والمراهقين من سن 5 إلى 17 سنة القرآن الكريم وعلوم الدين
+                        الإسلامي، من خلال تجربة مناسبة لمراحلهم العمرية، تساعدهم على حفظ القرآن وإتقان تلاوته والتعرف
+                        على المبادئ والقيم الإسلامية.
+                    </p>
+                    <p data-i18n="about.p2">
+                        نوفّر بيئة تعليمية تجمع بين التعلّم والتربية، وتغرس القيم الإسلامية في نفوس الأطفال بأسلوب قريب
+                        من قلوبهم.
+                    </p>
+                </div>
+                <div class="about__cards">
+                    <article class="mini-card reveal">
+                        <span class="mini-card__icon">🌿</span>
+                        <h3 data-i18n="about.mission">رسالتنا</h3>
+                        <p data-i18n="about.mission.p">أن ينشأ كل طفل على صحبة القرآن، حفظًا وتلاوةً وخُلُقًا.</p>
+                    </article>
+                    <article class="mini-card reveal">
+                        <span class="mini-card__icon">🎯</span>
+                        <h3 data-i18n="about.goals">أهدافنا</h3>
+                        <p data-i18n="about.goals.p">حفظ منظم، وتلاوة صحيحة، وفهم مبسّط لأحكام الدين، وسلوك قويم.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 3. PROGRAMS ============ -->
+        <section class="section section--alt" id="programs">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="eyebrow" data-i18n="programs.eyebrow">البرامج التعليمية</span>
+                    <h2 data-i18n="programs.title">برامج متكاملة لبناء الشخصية الإيمانية</h2>
+                    <p data-i18n="programs.sub">اختر ما يناسب طفلك أو اجمع بين أكثر من برنامج.</p>
+                </div>
+
+                <div class="grid grid--3">
+                    <article class="card program reveal" style="--c:#127a63">
+                        <div class="program__icon">📖</div>
+                        <h3 data-i18n="prog1.t">تحفيظ القرآن الكريم</h3>
+                        <p data-i18n="prog1.p">برامج منظمة لحفظ القرآن الكريم مع متابعة مستمرة لمستوى الطفل.</p>
+                    </article>
+                    <article class="card program reveal" style="--c:#d4a537">
+                        <div class="program__icon">🎙️</div>
+                        <h3 data-i18n="prog2.t">تعليم التلاوة</h3>
+                        <p data-i18n="prog2.p">تدريب على القراءة الصحيحة للقرآن الكريم وتصحيح الأخطاء أولًا بأول.</p>
+                    </article>
+                    <article class="card program reveal" style="--c:#2f8fb5">
+                        <div class="program__icon">🔤</div>
+                        <h3 data-i18n="prog3.t">أحكام التجويد</h3>
+                        <p data-i18n="prog3.p">تعليم قواعد التجويد بطريقة مبسطة تناسب الأطفال.</p>
+                    </article>
+                    <article class="card program reveal" style="--c:#7a5cc4">
+                        <div class="program__icon">🕌</div>
+                        <h3 data-i18n="prog4.t">علوم الدين الإسلامي</h3>
+                        <p data-i18n="prog4.p">التعريف بالمبادئ والأحكام الإسلامية الأساسية بأسلوب سهل.</p>
+                    </article>
+                    <article class="card program reveal" style="--c:#e08a4a">
+                        <div class="program__icon">🌟</div>
+                        <h3 data-i18n="prog5.t">قصص الأنبياء</h3>
+                        <p data-i18n="prog5.p">قصص شيّقة تساعد الأطفال على التعلم والاستفادة من سير الأنبياء.</p>
+                    </article>
+                    <article class="card program reveal" style="--c:#d6657a">
+                        <div class="program__icon">💚</div>
+                        <h3 data-i18n="prog6.t">الأخلاق والآداب الإسلامية</h3>
+                        <p data-i18n="prog6.p">غرس القيم والأخلاق الإسلامية في سلوك الأطفال اليومي.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 4. JOURNEY ============ -->
+        <section class="section" id="journey">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="eyebrow" data-i18n="journey.eyebrow">رحلة التعلم</span>
+                    <h2 data-i18n="journey.title">خطوة بخطوة نحو الإتقان</h2>
+                    <p data-i18n="journey.sub">مراحل التعلم والحفظ حسب عمر الطفل ومستواه.</p>
+                </div>
+
+                <ol class="steps">
+                    <li class="step reveal">
+                        <span class="step__num">1</span>
+                        <h3 data-i18n="step1.t">التأسيس</h3>
+                        <span class="level level--1" data-i18n="level.beginner">مبتدئ</span>
+                        <p data-i18n="step1.p">تعلّم الحروف ومخارجها والقراءة السليمة.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step__num">2</span>
+                        <h3 data-i18n="step2.t">التلاوة</h3>
+                        <span class="level level--2" data-i18n="level.basic">أساسيات</span>
+                        <p data-i18n="step2.p">قراءة متقنة من المصحف مع تصحيح الأخطاء.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step__num">3</span>
+                        <h3 data-i18n="step3.t">الحفظ والتجويد</h3>
+                        <span class="level level--3" data-i18n="level.intermediate">متوسط</span>
+                        <p data-i18n="step3.p">حفظ منظم مع تطبيق أحكام التجويد.</p>
+                    </li>
+                    <li class="step reveal">
+                        <span class="step__num">4</span>
+                        <h3 data-i18n="step4.t">الإتقان والمراجعة</h3>
+                        <span class="level level--4" data-i18n="level.advanced">متقدم</span>
+                        <p data-i18n="step4.p">مراجعة دورية وتثبيت المحفوظ والتعمق في علوم الدين.</p>
+                    </li>
+                </ol>
+
+                <div class="grid grid--3 ages">
+                    <article class="age reveal" style="--c:#e08a4a">
+                        <div class="age__range">5–8</div>
+                        <h3 data-i18n="age1.t">المرحلة التمهيدية</h3>
+                        <ul>
+                            <li data-i18n="age1.l1">تعلّم الحروف والقراءة</li>
+                            <li data-i18n="age1.l2">حفظ قصار السور</li>
+                            <li data-i18n="age1.l3">الأدعية والآداب الأساسية</li>
+                        </ul>
+                    </article>
+                    <article class="age reveal" style="--c:#127a63">
+                        <div class="age__range">9–12</div>
+                        <h3 data-i18n="age2.t">المرحلة المتوسطة</h3>
+                        <ul>
+                            <li data-i18n="age2.l1">تلاوة متقنة</li>
+                            <li data-i18n="age2.l2">حفظ منظم ومتابعة</li>
+                            <li data-i18n="age2.l3">التجويد المبسّط وقصص الأنبياء</li>
+                        </ul>
+                    </article>
+                    <article class="age reveal" style="--c:#7a5cc4">
+                        <div class="age__range">13–17</div>
+                        <h3 data-i18n="age3.t">المرحلة المتقدمة</h3>
+                        <ul>
+                            <li data-i18n="age3.l1">حفظ متقدم ومراجعة</li>
+                            <li data-i18n="age3.l2">أحكام التجويد</li>
+                            <li data-i18n="age3.l3">علوم الدين والأخلاق</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 5. WHY ============ -->
+        <section class="section section--alt" id="why">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="eyebrow" data-i18n="why.eyebrow">لماذا نحن؟</span>
+                    <h2 data-i18n="why.title">لماذا تختار منصتنا؟</h2>
+                </div>
+                <div class="grid grid--3">
+                    <article class="card feature reveal">
+                        <span class="feature__icon">🎓</span>
+                        <h3 data-i18n="why1.t">منهج مناسب للعمر</h3>
+                        <p data-i18n="why1.p">محتوى وأسلوب تدريس يراعي سن الطفل وقدرته على الاستيعاب.</p>
+                    </article>
+                    <article class="card feature reveal">
+                        <span class="feature__icon">🕊️</span>
+                        <h3 data-i18n="why2.t">بيئة هادئة وآمنة</h3>
+                        <p data-i18n="why2.p">أجواء تعليمية مريحة تشجّع الطفل على التعلّم بحب وطمأنينة.</p>
+                    </article>
+                    <article class="card feature reveal">
+                        <span class="feature__icon">📊</span>
+                        <h3 data-i18n="why3.t">متابعة مستمرة</h3>
+                        <p data-i18n="why3.p">نطلع ولي الأمر على مستوى الطفل وتقدمه في الحفظ والتلاوة.</p>
+                    </article>
+                    <article class="card feature reveal">
+                        <span class="feature__icon">👳</span>
+                        <h3 data-i18n="why4.t">معلمون مؤهلون</h3>
+                        <p data-i18n="why4.p">معلمون يجمعون بين العلم الشرعي والقدرة على التعامل مع الأطفال.</p>
+                    </article>
+                    <article class="card feature reveal">
+                        <span class="feature__icon">🎁</span>
+                        <h3 data-i18n="why5.t">تحفيز وتشجيع</h3>
+                        <p data-i18n="why5.p">أساليب تحفيز تبقي الطفل متحمسًا ومستمرًا في رحلته.</p>
+                    </article>
+                    <article class="card feature reveal">
+                        <span class="feature__icon">🌱</span>
+                        <h3 data-i18n="why6.t">تعليم وتربية معًا</h3>
+                        <p data-i18n="why6.p">لا نكتفي بالحفظ، بل نغرس القيم والأخلاق في سلوك الطفل.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 6. METHODOLOGY ============ -->
+        <section class="section" id="method">
+            <div class="container method">
+                <div class="method__text reveal">
+                    <span class="eyebrow" data-i18n="method.eyebrow">منهجية التعليم</span>
+                    <h2 data-i18n="method.title">كيف نعلّم ونتابع ونقيّم؟</h2>
+                    <ul class="method__list">
+                        <li><span>1</span>
+                            <div>
+                                <h3 data-i18n="m1.t">التلقين والتلاوة النموذجية</h3>
+                                <p data-i18n="m1.p">يستمع الطفل للتلاوة الصحيحة ويرددها مع المعلم حتى يتقنها.</p>
+                            </div>
+                        </li>
+                        <li><span>2</span>
+                            <div>
+                                <h3 data-i18n="m2.t">المراجعة المستمرة</h3>
+                                <p data-i18n="m2.p">جدول للمراجعة يثبّت المحفوظ ويمنع نسيانه.</p>
+                            </div>
+                        </li>
+                        <li><span>3</span>
+                            <div>
+                                <h3 data-i18n="m3.t">تقييم دوري</h3>
+                                <p data-i18n="m3.p">اختبارات بسيطة وودية لقياس مستوى الحفظ والتلاوة والتجويد.</p>
+                            </div>
+                        </li>
+                        <li><span>4</span>
+                            <div>
+                                <h3 data-i18n="m4.t">تحفيز ومكافآت</h3>
+                                <p data-i18n="m4.p">شهادات وهدايا رمزية تشجع الطفل على الاستمرار والتميّز.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- نموذج توضيحي لتقرير الطالب (قيم تجريبية) -->
+                <aside class="report reveal" aria-label="Sample report">
+                    <div class="report__head">
+                        <strong data-i18n="report.title">تقرير مستوى الطالب</strong>
+                        <span class="tag tag--sm" data-i18n="report.sample">مثال توضيحي</span>
+                    </div>
+                    <div class="meter" style="--v:85%"><label data-i18n="report.memo">الحفظ</label>
+                        <div class="meter__bar"><i></i></div><b>85%</b>
+                    </div>
+                    <div class="meter" style="--v:78%"><label data-i18n="report.recite">التلاوة</label>
+                        <div class="meter__bar"><i></i></div><b>78%</b>
+                    </div>
+                    <div class="meter" style="--v:65%"><label data-i18n="report.tajweed">التجويد</label>
+                        <div class="meter__bar"><i></i></div><b>65%</b>
+                    </div>
+                    <div class="meter" style="--v:92%"><label data-i18n="report.manners">الالتزام والسلوك</label>
+                        <div class="meter__bar"><i></i></div><b>92%</b>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ============ 7. TEACHERS ============ -->
+        <!-- ملاحظة: بيانات المعلمين نماذج مؤقتة، استبدلها بالأسماء والمؤهلات والخبرات الحقيقية -->
+        <section class="section section--alt" id="teachers">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="eyebrow" data-i18n="teachers.eyebrow">المعلمون</span>
+                    <h2 data-i18n="teachers.title">نخبة من المعلمين المتخصصين</h2>
+                    <p data-i18n="teachers.sub">تعرّف على معلمينا وخبراتهم ومؤهلاتهم.</p>
+                </div>
+                <div class="grid grid--3">
+                    <article class="card teacher reveal">
+                        <div class="teacher__avatar">👳</div>
+                        <h3 data-i18n="t1.n">اسم المعلم</h3>
+                        <span class="tag tag--sm" data-i18n="t1.r">تحفيظ وتجويد</span>
+                        <p data-i18n="t.p">أضف هنا المؤهل العلمي وسنوات الخبرة (مثل: إجازة، خريج كلية...).</p>
+                    </article>
+                    <article class="card teacher reveal">
+                        <div class="teacher__avatar">🧕</div>
+                        <h3 data-i18n="t2.n">اسم المعلمة</h3>
+                        <span class="tag tag--sm" data-i18n="t2.r">تأسيس وتلاوة</span>
+                        <p data-i18n="t.p">أضف هنا المؤهل العلمي وسنوات الخبرة (مثل: إجازة، خريج كلية...).</p>
+                    </article>
+                    <article class="card teacher reveal">
+                        <div class="teacher__avatar">👳</div>
+                        <h3 data-i18n="t3.n">اسم المعلم</h3>
+                        <span class="tag tag--sm" data-i18n="t3.r">علوم الدين والأخلاق</span>
+                        <p data-i18n="t.p">أضف هنا المؤهل العلمي وسنوات الخبرة (مثل: إجازة، خريج كلية...).</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 8. TESTIMONIALS ============ -->
+        <!-- ملاحظة: الآراء التالية نماذج مؤقتة، استبدلها بآراء حقيقية لأولياء الأمور -->
+        <section class="section" id="reviews">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="eyebrow" data-i18n="reviews.eyebrow">آراء أولياء الأمور</span>
+                    <h2 data-i18n="reviews.title">ماذا يقول أولياء الأمور؟</h2>
+                </div>
+                <div class="grid grid--3">
+                    <blockquote class="quote reveal">
+                        <p data-i18n="rev1.p">"لاحظت تحسنًا كبيرًا في تلاوة ابني، وأصبح يحرص على مراجعة وِرده كل يوم."
+                        </p>
+                        <footer><span class="avatar">أ</span>
+                            <div><strong data-i18n="rev1.n">ولي أمر طالب</strong><small data-i18n="rev1.c">برنامج
+                                    التحفيظ</small></div>
+                        </footer>
+                    </blockquote>
+                    <blockquote class="quote reveal">
+                        <p data-i18n="rev2.p">"أسلوب المعلمة لطيف جدًا، وبنتي بقت تستنى الحصة وتحكيلي عن قصص الأنبياء."
+                        </p>
+                        <footer><span class="avatar">م</span>
+                            <div><strong data-i18n="rev2.n">ولية أمر طالبة</strong><small data-i18n="rev2.c">قصص
+                                    الأنبياء</small></div>
+                        </footer>
+                    </blockquote>
+                    <blockquote class="quote reveal">
+                        <p data-i18n="rev3.p">"المتابعة منتظمة والتقارير واضحة، وعرفت بالضبط مستوى ابني وما يحتاجه."</p>
+                        <footer><span class="avatar">س</span>
+                            <div><strong data-i18n="rev3.n">ولي أمر طالب</strong><small
+                                    data-i18n="rev3.c">التجويد</small></div>
+                        </footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 9. FAQ ============ -->
+        <section class="section section--alt" id="faq">
+            <div class="container container--narrow">
+                <div class="section__head reveal">
+                    <span class="eyebrow" data-i18n="faq.eyebrow">الأسئلة الشائعة</span>
+                    <h2 data-i18n="faq.title">عندك سؤال؟ هنجاوبك</h2>
+                </div>
+                <div class="faq reveal">
+                    <details>
+                        <summary data-i18n="faq1.q">ما الأعمار المناسبة للالتحاق بالمنصة؟</summary>
+                        <p data-i18n="faq1.a">نستقبل الأطفال والمراهقين من سن 5 إلى 17 سنة، ولكل مرحلة عمرية برامج
+                            وأساليب تناسبها.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="faq2.q">هل يمكن للطفل البدء إذا كان لا يعرف القراءة؟</summary>
+                        <p data-i18n="faq2.a">نعم، نبدأ معه من مرحلة التأسيس: تعلّم الحروف ومخارجها ثم القراءة السليمة.
+                        </p>
+                    </details>
+                    <details>
+                        <summary data-i18n="faq3.q">كيف يتم تحديد مستوى الطفل؟</summary>
+                        <p data-i18n="faq3.a">نجري جلسة تقييم مبسّطة وودية عند البداية لمعرفة مستوى الطفل ووضعه في
+                            المرحلة المناسبة.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="faq4.q">كيف أتابع تقدم طفلي؟</summary>
+                        <p data-i18n="faq4.a">نوافيك بتقارير دورية عن مستوى الحفظ والتلاوة والتجويد، ويمكنك التواصل مع
+                            المعلم عند الحاجة.</p>
+                    </details>
+                    <details>
+                        <summary data-i18n="faq5.q">كيف أسجل طفلي، وما المواعيد المتاحة؟</summary>
+                        <p data-i18n="faq5.a">املأ نموذج التسجيل أسفل الصفحة أو راسلنا على واتساب، وسيتواصل معك فريقنا
+                            لتحديد المواعيد المناسبة.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ 10. REGISTER ============ -->
+        <section class="section register pattern pattern--light" id="register">
+            <div class="container register__grid">
+                <div class="register__info reveal">
+                    <span class="eyebrow eyebrow--light" data-i18n="reg.eyebrow">التسجيل</span>
+                    <h2 data-i18n="reg.title">ابدأ رحلة طفلك مع القرآن اليوم</h2>
+                    <p data-i18n="reg.sub">املأ البيانات وسيتواصل معك فريقنا في أقرب وقت.</p>
+                    <ul class="perks">
+                        <li data-i18n="reg.perk1">✔ جلسة تقييم لتحديد مستوى الطفل</li>
+                        <li data-i18n="reg.perk2">✔ منهج مناسب للعمر والمستوى</li>
+                        <li data-i18n="reg.perk3">✔ متابعة وتقارير دورية لولي الأمر</li>
+                    </ul>
+                </div>
+
+                <form class="form reveal" id="regForm" novalidate>
+                    <div class="form__row">
+                        <div class="field">
+                            <label for="childName" data-i18n="f.child">اسم الطفل</label>
+                            <input id="childName" name="childName" type="text" required
+                                data-i18n-placeholder="f.child.ph" placeholder="الاسم بالكامل" />
+                            <small class="error"></small>
+                        </div>
+                        <div class="field">
+                            <label for="childAge" data-i18n="f.age">سن الطفل</label>
+                            <input id="childAge" name="childAge" type="number" min="5" max="17" required
+                                data-i18n-placeholder="f.age.ph" placeholder="من 5 إلى 17" />
+                            <small class="error"></small>
+                        </div>
+                    </div>
+                    <div class="form__row">
+                        <div class="field">
+                            <label for="gender" data-i18n="f.gender">النوع</label>
+                            <select id="gender" name="gender" required>
+                                <option value="" data-i18n="f.choose">اختر</option>
+                                <option value="boy" data-i18n="f.boy">ولد</option>
+                                <option value="girl" data-i18n="f.girl">بنت</option>
+                            </select>
+                            <small class="error"></small>
+                        </div>
+                        <div class="field">
+                            <label for="level" data-i18n="f.level">المستوى الحالي</label>
+                            <select id="level" name="level" required>
+                                <option value="" data-i18n="f.choose">اختر</option>
+                                <option value="none" data-i18n="f.level1">مبتدئ (لا يعرف الحروف)</option>
+                                <option value="slow" data-i18n="f.level2">يقرأ بصعوبة</option>
+                                <option value="good" data-i18n="f.level3">يقرأ جيدًا</option>
+                                <option value="memo" data-i18n="f.level4">لديه محفوظات سابقة</option>
+                            </select>
+                            <small class="error"></small>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="program" data-i18n="f.program">البرنامج المطلوب</label>
+                        <select id="program" name="program" required>
+                            <option value="" data-i18n="f.program.choose">اختر البرنامج</option>
+                            <option value="hifz" data-i18n="prog1.t">تحفيظ القرآن الكريم</option>
+                            <option value="tilawa" data-i18n="prog2.t">تعليم التلاوة</option>
+                            <option value="tajweed" data-i18n="prog3.t">أحكام التجويد</option>
+                            <option value="ulum" data-i18n="prog4.t">علوم الدين الإسلامي</option>
+                            <option value="stories" data-i18n="prog5.t">قصص الأنبياء</option>
+                            <option value="akhlaq" data-i18n="prog6.t">الأخلاق والآداب الإسلامية</option>
+                            <option value="unsure" data-i18n="f.program.unsure">لست متأكدًا، أحتاج مساعدة</option>
+                        </select>
+                        <small class="error"></small>
+                    </div>
+                    <div class="form__row">
+                        <div class="field">
+                            <label for="parentName" data-i18n="f.parent">اسم ولي الأمر</label>
+                            <input id="parentName" name="parentName" type="text" required
+                                data-i18n-placeholder="f.parent.ph" placeholder="الاسم بالكامل" />
+                            <small class="error"></small>
+                        </div>
+                        <div class="field">
+                            <label for="phone" data-i18n="f.phone">رقم الهاتف / واتساب</label>
+                            <input id="phone" name="phone" type="tel" required dir="ltr" placeholder="01XXXXXXXXX" />
+                            <small class="error"></small>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="notes" data-i18n="f.notes">ملاحظات (اختياري)</label>
+                        <textarea id="notes" name="notes" rows="3" data-i18n-placeholder="f.notes.ph"
+                            placeholder="أي معلومات تريد إخبارنا بها"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn--primary btn--block" data-i18n="f.submit">إرسال طلب
+                        التسجيل</button>
+                    <div class="form__success" id="formSuccess" role="status" hidden>
+                        <p id="successText"></p>
+                        <a class="btn btn--wa btn--sm" id="waSend" href="#" target="_blank" rel="noopener"
+                            data-i18n="f.wa">إرسال البيانات عبر واتساب</a>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+        <!-- ============ 11. CONTACT ============ -->
+        <!-- استبدل بيانات التواصل والروابط بالبيانات الحقيقية (وحدّث رقم الواتساب في quran.js) -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="eyebrow" data-i18n="contact.eyebrow">تواصل معنا</span>
+                    <h2 data-i18n="contact.title">يسعدنا استقبال استفساراتك</h2>
+                </div>
+                <div class="grid grid--4">
+                    <a class="contact-card reveal" href="tel:+200000000000">
+                        <span>📞</span>
+                        <h3 data-i18n="contact.phone">الهاتف</h3>
+                        <p dir="ltr">+20 000 000 0000</p>
+                    </a>
+                    <a class="contact-card contact-card--wa reveal" href="#" data-wa target="_blank" rel="noopener">
+                        <span>💬</span>
+                        <h3 data-i18n="contact.wa">واتساب</h3>
+                        <p data-i18n="contact.wa.v">راسلنا مباشرة</p>
+                    </a>
+                    <a class="contact-card reveal" href="mailto:info@example.com">
+                        <span>✉️</span>
+                        <h3 data-i18n="contact.email">البريد الإلكتروني</h3>
+                        <p dir="ltr">info@example.com</p>
+                    </a>
+                    <div class="contact-card reveal">
+                        <span>📍</span>
+                        <h3 data-i18n="contact.address">العنوان</h3>
+                        <p data-i18n="contact.address.v">أضف العنوان هنا</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <div class="footer__brand">
+                <a href="#home" class="logo logo--light">
+                    <span class="logo__mark">☪</span>
+                    <span class="logo__text" data-i18n="brand">منصة نور</span>
+                </a>
+                <p data-i18n="footer.tag">نغرس حب القرآن والقيم الإسلامية في نفوس أبنائنا.</p>
+            </div>
+            <div class="socials" aria-label="Social media">
+                <a href="#" aria-label="Facebook" title="Facebook">f</a>
+                <a href="#" aria-label="Instagram" title="Instagram">in</a>
+                <a href="#" aria-label="YouTube" title="YouTube">▶</a>
+                <a href="#" aria-label="TikTok" title="TikTok">♪</a>
+                <a href="#" data-wa target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">✆</a>
+            </div>
+        </div>
+        <div class="footer__bottom">
+            <span>© <span id="year"></span> <span data-i18n="brand">منصة نور</span> — <span
+                    data-i18n="footer.rights">جميع الحقوق محفوظة</span></span>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp button -->
+    <a class="wa-float" href="#" data-wa target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 32 32" width="28" height="28" fill="currentColor" aria-hidden="true">
+            <path
+                d="M16 3C9.4 3 4 8.3 4 14.9c0 2.3.7 4.5 1.9 6.4L4 29l7.9-1.8c1.2.6 2.6 1 4.1 1 6.6 0 12-5.3 12-11.9S22.600 3 16 3zm0 21.800c-1.300 0-2.600-.3-3.700-.9l-.5-.3-4.600 1.100 1.200-4.400-.3-.5a9.700 9.700 0 0 1-1.500-5c0-5.400 4.500-9.800 10-9.800s10 4.400 10 9.800-4.500 10-10 10zm5.500-7.300c-.3-.2-1.800-.9-2.100-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-.9 1.200-.2.200-.3.200-.6.100-.3-.2-1.300-.5-2.400-1.500-.9-.8-1.500-1.800-1.700-2.100-.2-.3 0-.5.100-.6l.5-.5c.1-.2.200-.3.300-.5.100-.2 0-.4 0-.5-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1.100 1.100-1.100 2.600s1.100 3 1.300 3.200c.2.200 2.200 3.400 5.400 4.700.8.300 1.400.5 1.800.7.800.2 1.500.2 2 .1.600-.1 1.800-.7 2-1.400.3-.7.300-1.300.2-1.400-.1-.2-.3-.3-.6-.4z" />
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
